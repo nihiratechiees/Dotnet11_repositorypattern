@@ -1,0 +1,11 @@
+@LearnAPI_HostAddress = http://localhost:5198
+
+GET {{LearnAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{LearnAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
