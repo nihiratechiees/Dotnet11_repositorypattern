@@ -12,4 +12,9 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="11.0.1" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\LearnApi.Bussiness\LearnApi.Bussiness.csproj" />
+    <ProjectReference Include="..\LearnApi.Common\LearnApi.Common.csproj" />
+  </ItemGroup>
+
 </Project>

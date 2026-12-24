@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="../LearnApi.Bussiness/LearnApi.Bussiness.csproj" />
+  <Project Path="../LearnApi.Common/LearnApi.Common.csproj" />
+  <Project Path="../LearnApi.Dataaccess/LearnApi.Dataaccess.csproj" />
   <Project Path="LearnAPI.csproj" />
 </Solution>

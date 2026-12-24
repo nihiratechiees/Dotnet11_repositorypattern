@@ -1,5 +1,5 @@
-﻿using LearnAPI.Model;
-using LearnAPI.Service;
+﻿using LearnApi.Bussiness.Interface;
+using LearnApi.Common.Model;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
