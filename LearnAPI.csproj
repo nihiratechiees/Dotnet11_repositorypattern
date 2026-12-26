@@ -13,8 +13,14 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\LearnApi.Bussiness\LearnApi.Bussiness.csproj" />
-    <ProjectReference Include="..\LearnApi.Common\LearnApi.Common.csproj" />
+    <ProjectReference Include="LearnApi.Bussiness\LearnApi.Bussiness.csproj" />
+    <ProjectReference Include="LearnApi.Common\LearnApi.Common.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="LearnApi.Bussiness\**\*.cs" />
+    <Compile Remove="LearnApi.Common\**\*.cs" />
+    <Compile Remove="LearnApi.Dataaccess\**\*.cs" />
   </ItemGroup>
 
 </Project>

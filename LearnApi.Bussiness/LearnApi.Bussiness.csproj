@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LearnApi.Common\LearnApi.Common.csproj" />
+    <ProjectReference Include="..\LearnApi.Dataaccess\LearnApi.Dataaccess.csproj" />
+  </ItemGroup>
+
+</Project>
